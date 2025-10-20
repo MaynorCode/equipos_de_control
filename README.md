@@ -1,0 +1,1 @@
+# equipos_de_control
